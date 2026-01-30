@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+    <style>
+
+      .font {
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+ 
+}
+      .font1 {
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 40px;
+}
+    .overlay {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  background-color: rgba(56, 55, 55, 0.7); 
+  z-index: 1000;
+} 
+.centered3 {
+  
+     
+  position: absolute;
+  top: 400%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.centered2 {
+  
+     
+  position: absolute;
+  top: 290%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.centered1 {
+  
+     
+  position: absolute;
+  top: 180%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.centered {
+  
+     
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.top-left {
+  position: absolute;
+  top: 0px;
+  left: 16px;
+}
+.price {
+  color:rgb(15, 15, 15);
+  font-family: Arial Narrow Bold;
+  font-size: 25px;
+}
+.menu{
+  font-family: "Bonheur Royale", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+</style>
+</head>
+<body>
+    <div class="container-fluid">
+  
+  <img src="resturant images/menu.jpg" alt="Snow" style="width:100%;height:500px">
+   <h2 class="centered text-white font1">OUR MENU</h2>
+   </div> 
+   <br><br> 
+     <nav class="navbar navbar-expand-md navbar-light bg-dark fixed-top">
+      <div class="container-fluid">
+        <!-- logo -->
+          <div class="top-left">
+          <img src="resturant images/logo12.jpg" alt="Logo" width="50px" height="50"class="rounded-circle">
+          <h2 class=".about top-left text-success">FOODIES</h2>
+        </div>
+        
+
+        <!-- Toggler button -->
+     <div class="top-right">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarnav" aria-controls="navbarnav" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <!-- navbar-->
+        <div class="collapse navbar-collapse justify-content-center " id="navbarnav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active text-white " href="index.html">HOME</a></li>
+            <li class="nav-item"><a class="nav-link active text-white" href="2_about.html">ABOUT</a></li>
+            <li class="nav-item"><a class="nav-link active text-white" href="3_menu.html">MENU</a></li>
+            <li class="nav-item"><a class="nav-link active text-white" href="4_gallery.html">GALLERY</a></li>
+            <li class="nav-item"><a class="nav-link active text-white" href="5_contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </div>
+  </div>
+  <br><br>
+  <div class="container-fluid">
+    <div class="row">
+        <div class="col-lg-12">
+            <h5 class="font text-center">---Qualities in each dish---</h5>
+        </div>
+    </div>
+  </div>
+  <br>
+  <!-- first row -->
+  <div class="container img-fluid">
+    <div class="row">
+        <div class="col-md-2 ">
+       <img src="resturant images/chicken tikka.jpg"width="100"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Chicken Tikka-----------</h5>
+            <h6 class="font text-secondary">Chicken/italian</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$45</span>
+        </div>
+         <div class="col-md-2 ">
+       <img src="resturant images/honey.jpg"width="100"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Honey chicken-----------</h5>
+            <h6 class="font text-secondary">Chicken/italian</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$65</span>
+        </div>
+        
+        
+        
+
+      </div>
+    </div>
+    <br>
+<!-- second -->
+  <div class="container img-fluid">
+    <div class="row">
+        <div class="col-md-2 ">
+       <img src="resturant images/theriyakki.jpg"width="100"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Teriyaki Chicken-----------</h5>
+            <h6 class="font text-secondary">Chicken/italian</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$60</span>
+        </div>
+         <div class="col-md-2 ">
+       <img src="resturant images/Bulgogi.jpg"width="100"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Bulgogi Chicken-----------</h5>
+            <h6 class="font text-secondary">Chicken/italian</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$45</span>
+        </div>
+        
+        
+        
+
+      </div>
+    </div>
+    <br>
+    <!-- third -->
+
+    <div class="container img-fluid">
+    <div class="row">
+        <div class="col-md-2 ">
+       <img src="resturant images/garlic.jpg"width="100"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Garlic Chicken-----------</h5>
+            <h6 class="font text-secondary">Chicken/italian</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$45</span>
+        </div>
+         <div class="col-md-2 ">
+       <img src="resturant images/chilli.jpg"width="100"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Chilli Chicken-----------</h5>
+            <h6 class="font text-secondary">Chicken/italian</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$45</span>
+        </div>
+        
+        
+        
+
+      </div>
+    </div>
+    <br><br><br>
+
+    <!-- drinks -->
+     <div class="container-fluid">
+  
+
+   <h2 class=" text-dark text-center font">SPECIAL DRINKS</h2>
+   </div> 
+   <br><br><br>
+   <!-- first -->
+    <div class="container img-fluid">
+    <div class="row">
+        <div class="col-md-2 ">
+       <img src="resturant images/orange.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Orange---------------------</h5>
+            <h6 class="font text-secondary">Fresh and tangy with rich vitamin C.</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$45</span>
+        </div>
+         <div class="col-md-2 ">
+       <img src="resturant images/lime.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Lime---------------------</h5>
+            <h6 class="font text-secondary">Zesty and perfect for a fresh boost.</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$25</span>
+        </div>
+        
+        
+        
+
+      </div>
+    </div>
+    <br>
+    <!-- second -->
+       <div class="container img-fluid">
+    <div class="row">
+        <div class="col-md-2 ">
+       <img src="resturant images/strawberry.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Strawberry--------------------</h5>
+            <h6 class="font text-secondary">Sweet,juicy and refreshing.</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$45</span>
+        </div>
+         <div class="col-md-2 ">
+       <img src="resturant images/hibiscus.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Hibiscuss---------------------</h5>
+            <h6 class="font text-secondary">Floral,cooling and refreshing.</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$35</span>
+        </div>
+        
+        
+        
+
+      </div>
+    </div>
+    <br>
+<!-- third -->
+  <div class="container img-fluid">
+    <div class="row">
+        <div class="col-md-2 ">
+       <img src="resturant images/grapes.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Grapes---------------------</h5>
+            <h6 class="font text-secondary">Naturally sweet and energizing.</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$45</span>
+        </div>
+         <div class="col-md-2 ">
+       <img src="resturant images/pinapple.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Pinapple---------------------</h5>
+            <h6 class="font text-secondary">Trophical flavour with a zest twist.</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$65</span>
+        </div>
+        
+        
+        
+
+      </div>
+    </div>
+    <br> <br><br>
+    
+    <!-- dessert -->
+       <div class="container img-fluid">
+  
+  
+   <h2 class="text-center text-dark font">OUR DESSERT</h2>
+   </div> 
+   <br><br><br>
+   <!-- first -->
+     <!-- first -->
+    <div class="container img-fluid">
+    <div class="row">
+        <div class="col-md-2 ">
+       <img src="resturant images/black.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">BlackForest-------------------</h5>
+            <h6 class="font text-secondary">Rich chocolate with whipped cream.</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$45</span>
+        </div>
+         <div class="col-md-2 ">
+       <img src="resturant images/red.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Redvelvet---------------------</h5>
+            <h6 class="font text-secondary">Smooth,velvety and perfectly sweet.</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$65</span>
+        </div>
+        
+        
+        
+
+      </div>
+    </div>
+    <br>
+    <!-- second -->
+       <div class="container img-fluid">
+    <div class="row">
+        <div class="col-md-2 ">
+       <img src="resturant images/whiteforest.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">WhiteForest------------------</h5>
+            <h6 class="font text-secondary">Soft vanila layers with a cherry twist.</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$45</span>
+        </div>
+         <div class="col-md-2 ">
+       <img src="resturant images/choclate.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Choclate---------------------</h5>
+            <h6 class="font text-secondary">Classic iondulgence for every chocolates lover.</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$65</span>
+        </div>
+        
+        
+        
+
+      </div>
+    </div>
+    <br>
+<!-- third -->
+  <div class="container img-fluid">
+    <div class="row">
+        <div class="col-md-2 ">
+       <img src="resturant images/oreocake.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Oreo---------------------</h5>
+            <h6 class="font text-secondary">Crunchy cookies blended with creamy delight.</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$45</span>
+        </div>
+         <div class="col-md-2 ">
+       <img src="resturant images/redvelvet.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Strawberry--------------------</h5>
+            <h6 class="font text-secondary">Sweet and fruty layers with fresh strawberry.</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$65</span>
+        </div>
+        
+        
+        
+
+      </div>
+    </div>
+    <br><br><br><br>
+    <!-- shake -->
+     <div class="container img-fluid">
+  
+
+   <h2 class="text-center text-dark font">OUR SHAKES</h2>
+     </div>
+    
+   <br><br><br>
+   <!-- first -->
+    <div class="container img-fluid">
+    <div class="row">
+        <div class="col-md-2 ">
+       <img src="resturant images/kitkat.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Kitkat---------------------</h5>
+            <h6 class="font text-secondary">Crunchy choclate shake delight./</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$60</span>
+        </div>
+         <div class="col-md-2 ">
+       <img src="resturant images/cocunut.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Cocunut---------------------</h5>
+            <h6 class="font text-secondary">Cool and creamy topical sip.</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$65</span>
+        </div>
+        
+        
+        
+
+      </div>
+    </div>
+   
+    <br>
+    <!-- second -->
+       <div class="container img-fluid">
+    <div class="row">
+        <div class="col-md-2 ">
+       <img src="resturant images/mango.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Mango---------------------</h5>
+            <h6 class="font text-secondary">Sweet,juicy summer freshness.</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$60</span>
+        </div>
+         <div class="col-md-2 ">
+       <img src="resturant images/oreo.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Oreo---------------------</h5>
+            <h6 class="font text-secondary">Cookies blended into creamy shake.</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$60</span>
+        </div>
+        
+        
+        
+
+      </div>
+    </div>
+    <br>
+<!-- third -->
+  <div class="container img-fluid">
+    <div class="row">
+        <div class="col-md-2 ">
+       <img src="resturant images/avacado.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Avacado---------------------</h5>
+            <h6 class="font text-secondary">Smooth,rich,and healthy treat.</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$70</span>
+        </div>
+         <div class="col-md-2 ">
+       <img src="resturant images/pinappile shke.jpg"width="100"height="100px"class="rounded-circle">
+        </div>
+        <div class="col-md-3">
+            <h5 class="font ">Pinapple---------------------</h5>
+            <h6 class="font text-secondary">Tangy topical.</h6>
+        </div>
+        <div class="col-md-1">
+             <span class="price">$70</span>
+        </div>
+        
+        
+        
+
+      </div>
+    </div>
+ </div>
+    <br> <br><br>
+    <!-- footer -->
+      
+         <section style="background-color: #000; color: white; padding: 50px 0;">
+  <div class="container">
+    <div class="row text-start">
+
+      <!-- ABOUT US -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5 class="text-warning  font mb-3   text-center">ABOUT US</h5>
+        <p class="small text-white-50">
+          We are one of the best food destinations in Kozhikode, Kerala. We serve delicious, fresh, and hygienic dishes made with love to satisfy every craving.
+        </p>
+      </div>
+
+      <!-- CONTACT US -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5 class="text-warning  font mb-3">CONTACT US</h5>
+        <ul class="list-unstyled small text-white-50">
+          <li><i class="fa-solid fa-location-dot text-success me-2"></i>Kozhikode, Kerala, 675432</li>
+          <li><i class="fa-solid fa-phone text-success me-2"></i>9845234169</li>
+          <li><i class="fa-solid fa-envelope text-success me-2"></i>foodies@gmail.com</li>
+        </ul>
+      </div>
+
+      <!-- OPEN HOURS -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5 class="text-warning  font mb-3">OPEN HOURS</h5>
+        <ul class="list-unstyled small text-white-50">
+          <li>Monday - Friday : 8AM - 5PM</li>
+          <li>Saturday : 12AM - 5PM</li>
+          <li>Sunday : Closed</li>
+        </ul>
+      </div>
+
+      <!-- RESERVATIONS -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5 class="text-warning  font mb-3 ">RESERVATIONS</h5>
+        <ul class="list-unstyled small text-white-50">
+          <li><i class="fa-solid fa-phone text-success me-2"></i>9845234169</li>
+          <li><i class="fa-solid fa-envelope text-success me-2"></i>foodies@gmail.com</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <hr style="border-color: rgba(255,255,255,0.2);">
+    <div class="text-center mt-3 small text-white-50">
+      © 2025 <span class="text-warning fw-bold">FOODIES</span>. All Rights Reserved
+    </div>
+
+  </div>
+</section>
+                        
+</body>
+</html>

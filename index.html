@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+
+<link rel="stylesheet" type="text/css" href="style.css">
+
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+   
+
+<style>
+
+
+ 
+  .zoom:hover {
+        transform:scale(1.1);
+        transition:transform 0.0s ;
+}
+  .image-container img {
+      width: 100%;
+      height: 250;
+      display: block;
+    }
+    
+.overlay {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  background-color: rgba(56, 55, 55, 0.7); 
+  z-index: 1000;
+}
+
+
+.font {
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+ 
+}
+.font1 {
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+
+  font-size: 50px;
+}
+
+.font2 {
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+
+  font-size: 20px;
+}
+
+
+
+
+.pfont {
+ 
+ 
+  
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+P{
+        text-align:justify;
+        text-indent:100px;
+        word-spacing:5px;
+        letter-spacing:1px;
+        line-height:1.5;
+    }
+    
+.pfontt {
+  font-family: "Sirivennela", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.top-left {
+  position: absolute;
+  top: 3px;
+  left: 16px;
+}
+.centered {
+  
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+  
+}
+.menu-item {
+  display: flex;
+  align-items: center;      
+  justify-content: space-between;
+  padding: 10px 15px;
+  border-radius: 12px;
+  background:white;
+  max-height: 110px;        
+  margin-bottom: 15px;
+}
+
+.menu-item img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+.item-info {
+  flex: 1;                   /* middle text expand */
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.item-info h5 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.item-info p {
+  margin: 3px 0 0 0;
+  font-size: 13px;
+  color: #555;
+}
+
+.price {
+  font-size: 15px;
+  font-weight: bold;
+  color: red;
+  margin-left: 15px;
+  white-space: nowrap;
+}
+
+
+
+
+  .menu-item {
+  max-width: 350px;   
+  margin: auto;       
+  padding: 10px 15px; 
+}
+
+
+.item-info{
+  display: flex;
+  flex-direction: column; 
+  width:"100%"
+}
+.price {
+  color:red;
+  font-family: bold;
+}
+
+  .gallery-img {
+    width: 350px;
+    height: 200px;      /* same height for all */
+    object-fit: cover;  /* crop instead of stretch */
+    border-radius: 10px;
+  }
+
+
+
+.hfont {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+ .zoom:hover {
+        transform:scale(1.1);
+        transition:transform 0.1s ;
+}
+.footer {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+.footer{
+  color:rgb(255, 255, 255);
+  
+  margin-bottom: 5px;
+}
+</style>
+
+</style>
+</head>
+
+
+
+ 
+<body>
+    
+   <!-- navbar -->
+    <nav class="navbar navbar-expand-md navbar-light bg-dark fixed-top">
+      <div class="container-fluid">
+        <!-- logo -->
+          <div class="top-left">
+          <img src="resturant images/logo12.jpg" alt="Logo" width="50px" height="50"class="rounded-circle">
+          <h2 class=".about top-left text-success">FOODIES</h2>
+        </div>
+
+        
+
+        <!-- Toggler button -->
+     
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarnav" aria-controls="navbarnav" aria-expanded="false" aria-label="toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+
+            </button> 
+
+        <!-- navbar-->
+        <div class="collapse navbar-collapse justify-content-center " id="navbarnav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active text-white " href="index.html">HOME</a></li>
+            <li class="nav-item"><a class="nav-link active text-white" href="2_about.html">ABOUT</a></li>
+            <li class="nav-item"><a class="nav-link active text-white" href="3_menu.html">MENU</a></li>
+            <li class="nav-item"><a class="nav-link active text-white" href="4_gallery.html">GALLERY</a></li>
+            <li class="nav-item"><a class="nav-link active text-white" href="5_contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </div>
+  </div>
+
+  
+  <div class="container-fluid">
+   <div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#demo" data-bs-slide-to="1" ></button>
+            <button type="button" data-bs-target="#demo" data-bs-slide-to="2" ></button>
+              
+
+        </div> 
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+  <img src="resturant images/image1i.jpg" alt="Los Angeles" class="d-block" style="width:100%" height="650px">
+
+  <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
+      <h2 class="font1">Welcome to Foodies</h2> 
+    <br>
+   <h5 class="text-center font2">For Every Meals Tell a Story</h5>
+   
+
+
+   
+    
+  </div>
+</div>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+  AOS.init();
+</script>
+<div class="carousel-item">
+  <img src="resturant images/image2i.jpg" alt="Chicago" class="d-block" style="width:100%" height="650px">
+
+  <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
+    <h2 class="font1">Welcome to Foodies</h2>
+    <br>
+     <h5 class="text-center font2">For Every Meals Tell a Story</h5>
+    
+  </div>
+</div>
+
+<div class="carousel-item">
+  <img src="resturant images/image3i.jpg" alt="New York" class="d-block" style="width:100%" height="650px">
+
+  <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
+    <h2 class="font1">Welcome to Foodies</h2>
+    <br>
+     <h5 class="text-center font2">For Every Meals Tell a Story</h5>
+    
+  </div>
+</div>
+
+
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+         <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+        
+    </div>
+    </div>
+       
+        </div>
+      </div>
+   
+    <br><br><br>
+    <!-- about -->
+     <div class="container img-fluid">
+        <div class="row">
+            <div class="col-lg-6">
+                <h2 class="text-center font ">About us</h2>
+                <p class="p ">Welcome to Foodies, where great food meets warm hospitality.
+
+Founded in 2000, our restaurant is a celebration of  “modern fusion cuisine,” or “locally sourced. We believe that food is more than just a meal — it’s a way to bring people together and create lasting memories.
+
+Our menu is crafted with passion, using only the freshest ingredients and time-honored techniques. Whether you're joining us for a casual lunch, a romantic dinner, or a special occasion, were here to make your experience unforgettable.
+
+At fooies, we take pride in our welcoming atmosphere, attentive service, and commitment to quality in every dish we serve.
+
+Come dine with us and discover why foodies is a favorite destination for food lovers in calicut.
+            </div>
+            
+            <div class="col-lg-6">
+              <img src="resturant images/image4i.jpg"width="100%">
+            </div>
+        </div>
+        </div>
+   
+     <br><br>
+    <div class="container-fluid"> 
+
+<!-- Section -->
+  <div class="position-relative text-center">
+  <!-- Background Image -->
+   
+   <img src="resturant images/image5i.jpg" class="img-fluid w-100 " style="height:350px; object-fit:cover;">  
+
+  <!-- Centered Text -->
+<div class="position-absolute top-50 start-50 translate-middle text-white px-4">
+    <h2 class="fw-bold">Our Highlight</h2>
+    <p style="max-width:800px; margin:auto;" >
+      Experience the taste of modern fusion cuisine, crafted with passion and served with love. 
+      Come join us and make every meal a memory. With soft lighting, cozy seating, and soulful music, 
+      our restaurant offers an inviting atmosphere for every occasion. Whether it’s a casual hangout, 
+      a family dinner, or a romantic evening, the setting makes every moment unforgettable.
+    </p>
+  </div>
+</div>
+<br><br> 
+<!-- today special -->
+<!-- today special with background image -->
+<div class="container-fluid" 
+     style="background: url('resturant images/image6i.jpg') no-repeat center center/cover; 
+            background-attachment: fixed; 
+            background-size: cover; 
+            opacity: 0.95;">
+            <br><br><br>
+  <div class="row">
+    <div class="col-12">
+      <h2 class="font text-center text-white">Today Special Menu</h2>
+    </div>
+  </div>
+  <br>
+
+   
+   
+            
+          <div class="container img-fluid">
+    <div class="row">
+        <div class="col-lg-3">
+            <div class="card">
+                <div class="card-header"><img src="resturant images/burger.jfif"width="270"height="200" class="zoom"></div>
+                <div class="card-body"><p>In the world of food, few items command attention like the burger. It is more than a meal — it’s a symbol, an icon, a layered story served between two buns. While taste ultimately defines its worth, it is the burger’s aesthetics that create the first, most powerful impact. </p></div>
+           </div>
+           </div>
+
+           <div class="col-lg-3">
+            <div class="card">
+
+                <div class="card-header"><img src="resturant images/snack.jpg"width="270"height="200"class="zoom"></div>
+                <div class="card-body"><p>In a fast-paced world, few foods offer the same stillness as a bowl of soup. It is not just nourishment — it’s warmth, comfort, and memory liquefied. Whether it’s the slow simmer of a broth passed down through generations or the sharp clarity of a consommé.</p></div>
+           </div>
+           </div>
+           
+           <div class="col-lg-3">
+            <div class="card">
+
+                <div class="card-header"><img src="resturant images/vada.webp"width="270"height="200"class="zoom"></div>
+                <div class="card-body"><p>Bread is more than a side — it’s the beginning of everything. It has fed civilizations, sparked revolutions, and shaped cultures. The smell of freshly baked bread is universally comforting, almost spiritual. Whether it's a crusty artisan sourdough, a soft pita.</p></div>
+           </div>
+           </div>
+           
+           <div class="col-lg-3">
+            <div class="card">
+
+                <div class="card-header"><img src="resturant images/shh.webp"width="270"height="200"class="zoom"></div>
+                <div class="card-body"><p>Pasta, in all its varied forms, is a celebration of the humble elevated to the divine. A dish of pasta doesn’t need to be complicated to be profound. A simple cacio e pepe or aglio e olio, when executed with precision and care, can rival the most elaborate meals.</p></div>
+           </div>
+           
+
+           </div>
+          </div>
+          </div>
+</div>
+    </div>
+    
+    <br><br><br>
+
+
+
+
+
+           
+
+            
+   
+
+
+<!-- gallery --> 
+ <div class="container-fluid">
+  <div class="row">
+    <div class="col-lg-12">
+      <h2 class="font text-center">OUR GALLERY</h2>
+    </div>
+  </div>
+</div>
+
+
+<div class="container">
+  <div class="row ">
+    <div class="col-sm-4 text-center">
+      
+       <img src="resturant images/gallery1.jpg"width="230" class="rounded-circle"> 
+       <h6 class="font">SANDWHICH</h6>
+       
+       
+      </div>
+    
+   <div class="col-sm-4 text-center">
+  <img src="resturant images/gallery2.jpg" width="230" class="rounded-circle mx-auto d-block mb-2">
+  <h6 class="font mb-1">BURGER</h6>
+ 
+</div>
+
+    <div class="col-sm-4 text-center">
+      <img src="resturant images/gallery3.jpg"width="230" class="rounded-circle">
+      <h6 class="font text-center">SHAWARMMA</h6>
+       
+    </div>
+  </div>
+
+  <div class="row ">
+    <div class="col-sm-4 text-center">
+      <img src="resturant images/gallery4.jpg" width="230" class="rounded-circle">
+          <h6 class="font"> CARAMAL SHAKES</h6>
+       
+    </div>
+    <div class="col-sm-4 text-center">
+      <img src="resturant images/gallery5.jpg"width="230" class="rounded-circle ">
+          <h6 class="font">COLDCOFFEE</h6>
+       
+    </div>
+    <div class="col-sm-4 text-center">
+      <img src="resturant images/gallery6.jpg" width="230"height="230" class="rounded-circle">
+          <h6 class="font">MIXEDFRUIT</h6>
+      
+    </div>
+  </div>
+  <div class="row g-3 ">
+    <div class="col-sm-4 text-center">
+      <img src="resturant images/gallery7.jpg" width="230" class="rounded-circle">
+      <h6 class="font">STRAWBERRY</h6>
+       
+    </div>
+    <div class="col-sm-4 text-center">
+      <img src="resturant images/gallery8.jpg" width="230" class="rounded-circle">
+      <h6 class="font">CHOCOLATE</h6>
+      
+    </div>
+    <div class="col-sm-4 text-center">
+      <img src="resturant images/gallery9.jpg" width="230" class="rounded-circle">
+      <h6 class="font">REDVELVET</h6>
+       
+    </div>
+  </div>
+</div>
+<br><br> 
+<!-- book table -->
+ <div class="container-fluid text-white font"
+     style="background: url('resturant images/image61.jpg') no-repeat center center/cover; 
+            background-attachment: fixed;">
+
+            <br>
+
+  
+
+<div class="container-fluid">
+  <div class="col-lg-12">
+    <h3 class="text-center font">BOOK YOUR TABLE</h3>
+  </div>
+</div>
+<div class="container">
+  
+      <form action="insert.php"method="POST">
+            
+                <div class="mb-3">
+                    <label for="email">Email:</label>
+                    <input type="email" class="form-control" id="email" placeholder="enter email" name="email">
+                </div>
+    
+    <div class="mb-3">
+      <label for="name">name:</label>
+      <input type="name" class="form-control" id="name" placeholder="enter name" name="name">
+      </div>
+
+
+       <div class="mb-3">
+      <label for="guest">guest:</label>
+      <input type="guest" class="form-control" id="guest" placeholder="guest" name="guest">
+      </div>
+
+
+      
+
+      <div class="mb-3">
+      <label for="phone">phone:</label>
+      <input type="phone" class="form-control" id="phone" placeholder="enter phone" name="phone">
+      </div>
+       
+ <div class="d-flex justify-content-center">
+    <button type="submit" class="btn btn-warning">MAKE RESERVATION</button>
+</div>
+<br><br>
+
+ </div>
+ </div>
+ 
+ <br><br> 
+  <!-- happy customers  -->
+<!-- <div class="container-fluid" 
+      style="background: url('resturant images/caro1.jpg') no-repeat center center/cover; 
+            background-attachment: fixed; 
+            background-size: cover; 
+            opacity: 0.95;">    -->
+           
+             
+            <section class="testimonial text-center">
+        <div class="container">
+
+            <div class="heading white-heading">
+                Testimonial
+            </div>
+            <div id="testimonial4" class="carousel slide testimonial4_indicators testimonial4_control_button thumb_scroll_x swipe_x" data-ride="carousel" data-pause="hover" data-interval="5000" data-duration="2000">
+             
+                <div class="carousel-inner" role="listbox">
+                    <div class="carousel-item active">
+                        <div class="testimonial4_slide">
+                            <img src="https://i.ibb.co/8x9xK4H/team.jpg" class="img-circle img-responsive" /><br><br>
+                            <p>“The grilled salmon was perfectly cooked with a crispy skin and tender inside, served with a vibrant citrus glaze that elevated the dish.” </p>
+                            <h4>Maximilian</h4>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="testimonial4_slide">
+                            <img src="https://i.ibb.co/8x9xK4H/team.jpg" class="img-circle img-responsive" /><p>“Our server was warm, prompt, and gave great recommendations. We felt genuinely welcomed throughout the meal.” </p>
+                            <h4>Leonidas</h4>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="testimonial4_slide">
+                            <img src="https://i.ibb.co/8x9xK4H/team.jpg" class="img-circle img-responsive" />
+                            <p>“The dim lighting and soft jazz created a cozy, intimate setting, perfect for a date night. Tables were clean and well-spaced.” </p>
+                            <h4>Cassius</h4>
+                        </div>
+                    </div>
+                </div>
+                <a class="carousel-control-prev" href="#testimonial4" data-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </a>
+                <a class="carousel-control-next" href="#testimonial4" data-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </a>
+            </div>
+        </div>
+    </section>
+    <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script>
+<script src='https://maxcdn.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js'></script>
+ 
+
+
+
+<br><br>
+
+
+         <!-- footer -->
+
+
+         <section style="background-color: #000; color: white; padding: 50px 0;">
+  <div class="container">
+    <div class="row text-start">
+
+      <!-- ABOUT US -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5 class="text-warning  font mb-3   text-center">ABOUT US</h5>
+        <p class="small text-white-50">
+          We are one of the best food destinations in Kozhikode, Kerala. We serve delicious, fresh, and hygienic dishes made with love to satisfy every craving.
+        </p>
+      </div>
+
+      <!-- CONTACT US -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5 class="text-warning  font mb-3">CONTACT US</h5>
+        <ul class="list-unstyled small text-white-50">
+          <li><i class="fa-solid fa-location-dot text-success me-2"></i>Kozhikode, Kerala, 675432</li>
+          <li><i class="fa-solid fa-phone text-success me-2"></i>9845234169</li>
+          <li><i class="fa-solid fa-envelope text-success me-2"></i>foodies@gmail.com</li>
+        </ul>
+      </div>
+
+      <!-- OPEN HOURS -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5 class="text-warning  font mb-3">OPEN HOURS</h5>
+        <ul class="list-unstyled small text-white-50">
+          <li>Monday - Friday : 8AM - 5PM</li>
+          <li>Saturday : 12AM - 5PM</li>
+          <li>Sunday : Closed</li>
+        </ul>
+      </div>
+
+      <!-- RESERVATIONS -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5 class="text-warning  font mb-3 ">RESERVATIONS</h5>
+        <ul class="list-unstyled small text-white-50">
+          <li><i class="fa-solid fa-phone text-success me-2"></i>9845234169</li>
+          <li><i class="fa-solid fa-envelope text-success me-2"></i>foodies@gmail.com</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <hr style="border-color: rgba(255,255,255,0.2);">
+    <div class="text-center mt-3 small text-white-50">
+      © 2025 <span class="text-warning fw-bold">FOODIES</span>. All Rights Reserved
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>
